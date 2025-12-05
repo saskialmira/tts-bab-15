@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fathia Adiana - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #B88B8B 0%, #9B7272 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a657c 0%, #486b9a 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .profile-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 6px solid white;
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        section {
+            padding: 50px 40px;
+        }
+
+        section:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        h2 {
+            color: #B88B8B;
+            margin-bottom: 25px;
+            font-size: 2em;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #B88B8B 0%, #9B7272 100%);
+            border-radius: 2px;
+        }
+
+        .about p {
+            line-height: 1.9;
+            color: #555;
+            font-size: 1.15em;
+            text-align: justify;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #B88B8B;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .info-card h3 {
+            color: #B88B8B;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .info-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-item {
+            background: linear-gradient(135deg, #B88B8B 0%, #9B7272 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(184, 139, 139, 0.3);
+        }
+
+        .skill-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(184, 139, 139, 0.4);
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .contact-links a {
+            text-decoration: none;
+            color: white;
+            background: linear-gradient(135deg, #4e7c8e 0%, #13344c 100%);
+            padding: 15px 35px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(29, 87, 114, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-links a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(184, 139, 139, 0.5);
+        }
+
+        footer {
+            background: #2c2c2c;
+            text-align: center;
+            padding: 25px;
+            color: #ccc;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        .social-tag {
+            color: #B88B8B;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2em;
+            }
+            
+            section {
+                padding: 40px 25px;
+            }
+
+            .profile-img {
+                width: 150px;
+                height: 150px;
+            }
+
+            .contact-links {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .contact-links a {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-section">
+                <img src="WhatsApp Image 2025-11-27 at 13.36.11 (2).jpg" alt="Fathia Adiana Bhakti" class="profile-img">
+                <div>
+                    <h1>Fathia Adiana Bhakti</h1>
+                    <p class="subtitle">| F3401241045 | IPB Student</p>
+                </div>
+            </div>
+        </header>
+
+        <section class="about">
+            <h2>Tentang Saya</h2>
+            <p>
+                Hai! Aku Fathia Adiana Bhakti, mahasiswi IPB University yang suka mengeksplor banyak hal. 
+                Aku senang mengeksplorasi dan menciptakan pengalaman baru yang menarik. 
+        </section>
+
+        <section style="background: #f8f9fa;">
+            <h2>Informasi</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>🎓 Pendidikan</h3>
+                    <p>IPB University (Institut Pertanian Bogor)</p>
+                </div>
+                <div class="info-card">
+                    <h3>📍 Lokasi</h3>
+                    <p>Bogor, West Java, Indonesia</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills">
+            <h2>Skills & Expertise</h2>
+            <div class="skill-list">
+                <span class="skill-item">Microsoft</span>
+                <span class="skill-item">Komunikasi</span>
+                <span class="skill-item">Teamwork</span>
+                <span class="skill-item">Problem Solving</span>
+            </div>
+        </section>
+
+        <section class="contact" style="background: #f8f9fa;">
+            <h2>Mari Terhubung</h2>
+            <div class="contact-links">
+                <a href="mailto:fathiabhakti@apps.ipb.ac.id">
+                    📧 Email
+                </a>
+                <a href="https://instagram.com/fathiadiana" target="_blank">
+                    📷 Instagram
+                </a>
+                <a href="https://github.com/fathiabhakti-bot" target="_blank">
+                    💻 GitHub
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 Fathia Adiana Bhakti. All rights reserved.</p>
+            <p>Made with 💜 using HTML & CSS</p>
+            <p class="social-tag">@fathiabhakti</p>
+        </footer>
+    </div>
+</body>
+</html>
